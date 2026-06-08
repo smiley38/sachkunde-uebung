@@ -15,4 +15,4 @@ python notizen.py
 
 ## Mitwirken
 
-Pull Requests sind willkomen! Bitte lies zuerst die Richtlininen.
+Pull Requests sind willkommen! Bitte lies zuerst die Richtlinien.
